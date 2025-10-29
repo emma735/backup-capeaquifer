@@ -1,0 +1,22 @@
+/* src/components/Services/ServiceCards.css */
+
+.serviceCards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.serviceCard {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  width: 280px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+
+
